@@ -6,7 +6,7 @@
 
 B.Tech AI & ML graduate building backend systems, AI-powered applications, and production-oriented software.
 
-[Live Project](https://frontend-production-044d3.up.railway.app) · [Portfolio](https://lavishs-portfolio.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/lavish-rahangdale) · [Email](mailto:lavishr213@gmail.com)
+[Live Project](https://invoiceiq-ebon.vercel.app) · [Portfolio](https://lavishs-portfolio.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/lavish-rahangdale) · [Email](mailto:lavishr213@gmail.com)
 
 </div>
 
@@ -24,16 +24,16 @@ My current focus is building strong backend engineering fundamentals with **Java
 
 ### InvoiceIQ — AI-Powered Invoice & Expense Automation Platform
 
-A production-oriented, multi-tenant invoice automation platform built with **Java 21, Spring Boot, PostgreSQL, FastAPI, OCR, JobRunr, JWT/RBAC, Docker, AWS S3, and Railway**.
+A production-oriented, multi-tenant invoice automation platform built with **Java 21, Spring Boot, Next.js, PostgreSQL, FastAPI, OCR, JobRunr, JWT/RBAC, Docker, AWS S3, Vercel, and Railway**.
 
 - Multi-tenant architecture with tenant isolation and role-based access control
 - Invoice CRUD, validation, idempotency, duplicate detection, and optimistic locking
 - Asynchronous document processing with JobRunr and a private FastAPI OCR service
 - Deterministic invoice extraction with OCR and financial validation
 - Approval workflow with concurrency-safe state transitions and audit logging
-- Private AWS S3 document storage with production deployment on Railway
+- Private AWS S3 document storage with Vercel frontend and Railway backend/OCR deployment
 
-[View InvoiceIQ](https://github.com/Lavish911/invoiceiq) · [Live Demo](https://frontend-production-044d3.up.railway.app)
+[View InvoiceIQ](https://github.com/Lavish911/invoiceiq) · [Live Demo](https://invoiceiq-ebon.vercel.app)
 
 ## Other Work
 
@@ -64,7 +64,7 @@ OCR · Tesseract · Computer Vision · NLP · Scikit-learn · XGBoost · TensorF
 OOP · DSA · DBMS · Multi-Tenancy · Concurrency · Idempotency · Optimistic Locking · API Design · Async Processing · Unit & Integration Testing
 
 **Cloud / DevOps**  
-Docker · AWS S3 · AWS IAM · Railway · Linux · Git · CI/CD
+Docker · AWS S3 · AWS IAM · Vercel · Railway · Linux · Git · CI/CD
 
 **Testing**  
 JUnit · Mockito · Testcontainers · Pytest · Vitest
