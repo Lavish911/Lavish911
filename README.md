@@ -37,6 +37,12 @@ A production-oriented, multi-tenant invoice automation platform built with **Jav
 
 ## Other Work
 
+### [Aura AI](https://github.com/Lavish911/aura_ai) — Mood journal
+
+I built a browser-based journal that combines English text analysis with optional, on-device facial expression recognition. When the cues disagree, Aura asks you to choose your mood. It saves entries in your browser and generates four soundscapes with the Web Audio API.
+
+[Try Aura](https://aura-by-lavish.vercel.app/) · [Explore the code](https://github.com/Lavish911/aura_ai/tree/main/src) · [View tests](https://github.com/Lavish911/aura_ai/blob/main/tests/logic.test.js)
+
 ### Interview Copilot AI
 Real-time interview practice application using React, Node.js, Socket.io, Gemini API, and Docker.
 
