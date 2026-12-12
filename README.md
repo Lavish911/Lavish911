@@ -43,14 +43,23 @@ I built a browser-based journal that combines English text analysis with optiona
 
 [Try Aura](https://aura-by-lavish.vercel.app/) · [Explore the code](https://github.com/Lavish911/aura_ai/tree/main/src) · [View tests](https://github.com/Lavish911/aura_ai/blob/main/tests/logic.test.js)
 
-### Interview Copilot AI
-Real-time interview practice application using React, Node.js, Socket.io, Gemini API, and Docker.
+### [Interview Copilot AI](https://github.com/Lavish911/interview_copilot_aii) — Interview practice
 
-### SRRIS
-AI-driven stroke risk and recovery decision-support system combining machine learning, NLP, OCR, and predictive models.
+Ask a question about your notes and inspect the passages that informed the answer. React and Socket.IO connect the practice workspace to a Node.js server with Gemini, OpenAI and a built-in fallback.
 
-### Decentralized e-Voting System
-Blockchain-based electronic voting application focused on transparent and tamper-resistant vote management.
+[Try Copilot](https://interview-copilot-aii.vercel.app/) · [See how retrieval works](https://github.com/Lavish911/interview_copilot_aii/blob/main/server/rag_engine.js)
+
+### [SRRIS](https://github.com/Lavish911/SRRIS-Stroke-Risk-Recovery-Information-System-) — Stroke risk and recovery research
+
+I contributed to a team research prototype that brings document extraction, risk models and a 90-day recovery view into a FastAPI and Next.js application. The walkthrough uses synthetic patient records.
+
+[View the dashboard screenshots](https://github.com/Lavish911/SRRIS-Stroke-Risk-Recovery-Information-System-#walk-through-a-record) · [Explore the recovery service](https://github.com/Lavish911/SRRIS-Stroke-Risk-Recovery-Information-System-/blob/main/backend/app/services/recovery_engine.py)
+
+### [DecentraVote](https://github.com/Lavish911/Voting-Full_stack) — Decentralized voting
+
+A Solidity and Web3.js app with a wallet-free simulation and a Sepolia testnet deployment. The contract controls when voting opens and closes and enforces one vote per address.
+
+[Try the demo](https://evotingdapp-mu.vercel.app/) · [Read the contract tests](https://github.com/Lavish911/Voting-Full_stack/blob/main/test/election.js)
 
 ## Technical Stack
 
